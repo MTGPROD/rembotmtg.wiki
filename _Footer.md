@@ -1,1 +1,1 @@
-Note: if you have any problems with this you can ask for help in <a href="">Rem Empire</a>
+Note: if you have any problems with this you can ask for help in [Rem Empire](https://discord.gg/KEaGP7Z)
